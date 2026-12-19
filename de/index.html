@@ -12,7 +12,7 @@ h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.15rem;margin-top:2rem}nav{fo
 <nav><a href="../" hreflang="en" lang="en">English</a></nav>
 <main>
 <h1>Datenschutzerklärung TransitHunt</h1>
-<p>Stand: 3. Oktober 2026. Diese Erklärung gilt für die App TransitHunt in ihrer geschlossenen Testphase (TestFlight und interner Test-Track von Google Play).</p>
+<p>Stand: 19. Dezember 2026. Diese Erklärung gilt für die App TransitHunt.</p>
 <h2>Verantwortlich</h2>
 <p>CundA Development<br>
 Alexander Duschau-Wicke<br>
@@ -21,23 +21,31 @@ E-Mail: <a href="mailto:cunda-development@pm.me">cunda-development@pm.me</a></p>
 <p>TransitHunt ist ein Standortspiel für zwei oder mehr Personen in einer Stadt: Mr. X versteckt sich, die Detektive versuchen, ihn zu fangen. Dafür verarbeitet die App während eines Spiels deinen Standort.</p>
 <h2>Welche Daten die App verarbeitet und wozu</h2>
 <ul>
-<li><strong>Anonymes Konto.</strong> Beim ersten Start legt die App auf unserem Server ein anonymes Konto an: eine zufällige Kennung. Kein Name, keine E-Mail-Adresse, keine Telefonnummer, kein Passwort. Zweck: dein Gerät im Spiel wiederzuerkennen.</li>
+<li><strong>Anonymes Konto.</strong> Wenn du zum ersten Mal ein Spiel erstellst oder einem beitrittst, legt die App nach deiner Einwilligung (siehe unten) auf unserem Server ein anonymes Konto an: eine zufällige Kennung. Kein Name, keine E-Mail-Adresse, keine Telefonnummer, kein Passwort. Zweck: dein Gerät im Spiel wiederzuerkennen. Bei der Anmeldung speichert unser Server auch die IP-Adresse und eine technische Angabe zur App-Software (etwa "Dart/3.14"); beides wird mit dem Konto gelöscht.</li>
 <li><strong>Anzeigename.</strong> Der Name, den du beim Beitreten zu einem Spiel eingibst. Die anderen Spielenden dieses Spiels sehen ihn.</li>
-<li><strong>Standort während eines Spiels.</strong> Solange du in einem Spiel bist, liest die App den Standort deines Geräts (GPS) und sendet ihn an unseren Server, auch wenn die App im Hintergrund läuft oder der Bildschirm gesperrt ist (Android zeigt dann eine Benachrichtigung, iOS den Standort-Hinweis). Die anderen Spielenden sehen Positionen nach den Spielregeln, die Position von Mr. X zum Beispiel nur bei Enthüllungen. Ausserhalb eines Spiels liest die App keinen Standort, und der Standort wird für nichts anderes als das Spiel verwendet.</li>
-<li><strong>Spieldaten.</strong> Spielcode, Rollen, Beginn und Ende des Spiels, Fangversuche mit Zeit und Abstand, Verbindungsstatus (ob du gerade online bist).</li>
+<li><strong>Standort während eines Spiels.</strong> Solange du in einem Spiel bist, liest die App den Standort deines Geräts (GPS) und sendet ihn an unseren Server, auch wenn die App im Hintergrund läuft oder der Bildschirm gesperrt ist (Android zeigt dann eine Benachrichtigung, iOS den Standort-Hinweis). Die anderen Spielenden sehen Positionen nach den Spielregeln, die Position von Mr. X zum Beispiel nur, wenn Mr. X auftaucht. Ausserhalb eines Spiels liest die App keinen Standort, und der Standort wird für nichts anderes als das Spiel verwendet.</li>
+<li><strong>Spieldaten.</strong> Spielcode, Rollen, Beginn und Ende des Spiels, Fangversuche mit Zeit und Abstand und die Antworten darauf, Verbindungsstatus (wann dein Gerät zuletzt online war).</li>
+<li><strong>Einwilligung.</strong> Wer eingewilligt hat (du oder eine erziehungsberechtigte Person), wann und in welche Version des Einwilligungstexts. Kein Geburtsdatum und keine Kontaktangaben.</li>
 </ul>
 <h2>Wo die Daten liegen und wie lange</h2>
-<p>Unser Server läuft bei Supabase in der Datenregion Europa (Zürich, Schweiz). Positionen werden 30 Tage nach ihrer Aufzeichnung automatisch gelöscht; ein Spiel mit seinen Spielenden, Anzeigenamen, Fangversuchen und übrigen Spieldaten 30 Tage nach seinem Ende. Die zufällige Kennung des anonymen Kontos bleibt bestehen, bis du ihre Löschung verlangst.</p>
+<p>Unser Server läuft bei Supabase in der Datenregion Europa (Zürich, Schweiz). Positionen werden 30 Tage nach ihrer Aufzeichnung automatisch gelöscht; ein Spiel mit seinen Spielenden, Anzeigenamen, Fangversuchen und übrigen Spieldaten 30 Tage nach seinem Ende. Ein Konto, das älter als 30 Tage ist und zu keinem Spiel gehört, kann automatisch gelöscht werden. Löschst du deine Daten in der App, wird alles, was das Spiel über dich gespeichert hat, sofort gelöscht (siehe unten). Unabhängig davon protokolliert Supabase Anfragen und Anmeldungen mit der IP-Adresse und der Kennung des Kontos und bewahrt diese Protokolle so lange auf, wie es die eigene Richtlinie von Supabase vorsieht; sie werden nicht zusammen mit dem Konto gelöscht.</p>
+<h2>Einwilligung und Alter</h2>
+<p>Vor deinem ersten Spiel fragt die App, ob du mindestens 16 bist oder jünger, und bittet dann um deine Einwilligung in die hier beschriebene Verarbeitung. Bist du unter 16, muss eine erziehungsberechtigte Person auf deinem Handy einwilligen. Auf einem Handy, das noch kein Konto hat, sendet die App vor der Einwilligung nichts an unseren Server oder an Sentry und legt kein Konto an. Du widerrufst die Einwilligung, indem du deine Daten in der App löschst.</p>
 <h2>Absturzberichte</h2>
-<p>Stürzt die App ab oder tritt ein Fehler auf, sendet sie einen Bericht an Sentry (Functional Software, Inc.) in der Datenregion EU (Deutschland). Berichtet werden Abstürze, Fehler, Hänger der App (iOS), «App reagiert nicht» (Android) und Beendigungen der App durch iOS im Vordergrund (meist wegen Speichermangels).</p>
+<p>Absturzberichte sind freiwillig und bleiben ausgeschaltet, bis du sie einschaltest. Das geht auf dem Einwilligungsbildschirm oder später auf der Datenschutz-Seite der App. Hast du sie eingeschaltet und stürzt die App ab oder tritt ein Fehler auf, sendet sie einen Bericht an Sentry (Functional Software, Inc.) in der Datenregion EU (Deutschland). Berichtet werden Abstürze, Fehler, Hänger der App (iOS), "App reagiert nicht" (Android) und Fälle, in denen iOS die App beendet, während sie im Vordergrund ist (meist wegen Speichermangels).</p>
 <p>Ein Bericht enthält: technische Angaben zum Fehler (Stacktrace), Gerätemodell, Betriebssystem und Version, Sprache, Zeitzone, App-Version, den technischen Zustand des Geräts (etwa Speicher, Akkustand, erteilte Berechtigungen), eine zufällige Kennung der App-Installation und unter iOS eine verschlüsselte (pseudonymisierte) Gerätekennung. Er enthält keine Position aus dem Spiel und keine Spielinhalte; Kennungen in Fehlermeldungen werden gekürzt. Deine IP-Adresse wird nicht gespeichert. Beim Empfang leitet Sentry aus ihr möglicherweise einen ungefähren Ort (Land und Stadt) ab. Berichte werden höchstens 90 Tage aufbewahrt.</p>
 <p>Zweck: Fehler finden und beheben.</p>
 <h2>Karte</h2>
 <p>Die Kartenbilder werden von OpenFreeMap (<a href="https://openfreemap.org">openfreemap.org</a>) geladen. Deren Server erhalten dabei, wie bei jeder Website, deine IP-Adresse und den angefragten Kartenausschnitt.</p>
 <h2>App-Stores</h2>
 <p>Die Verteilung über TestFlight (Apple) und Google Play unterliegt deren eigenen Datenschutzerklärungen.</p>
-<h2>Was in der Testphase noch fehlt</h2>
-<p>In der App gibt es noch keine Einwilligungsabfrage, keine Löschung und keinen Export deiner Daten. Beides kommt, bevor die App über die geschlossene Testgruppe hinaus verfügbar wird. Bis dahin genügt eine Nachricht an die oben genannte Adresse: Wir löschen oder exportieren deine Daten (Konto, Anzeigenamen, Positionen, Spieldaten) innerhalb von 30 Tagen.</p>
+<h2>Deine Daten in der App</h2>
+<p>Die Datenschutz-Seite der App, vom Startbildschirm aus erreichbar, verlinkt diese Erklärung und bietet zwei Aktionen:</p>
+<ul>
+<li><strong>Meine Daten exportieren</strong> speichert deine Daten als Datei über das Teilen-Menü deines Handys: die Kennung des Kontos, deine Anzeigenamen, deine Spiele mit deiner Rolle, deine Positionen, deine Fangversuche und Antworten und deine Einwilligungen. Die Datei enthält keine Namen oder Positionen anderer Spielender.</li>
+<li><strong>Meine Daten löschen</strong> löscht dein Konto und deine Daten sofort von unserem Server und entfernt, was die App auf dem Handy gespeichert hat. Damit widerrufst du deine Einwilligung. Deine Spiele bleiben für die anderen bestehen, ohne deinen Namen, deine Positionen und Fangversuche; im Spiel ist nur vermerkt, dass Einträge entfernt wurden. Bist du noch in einem Spiel, bittet dich die App, es zuerst zu verlassen. Bereits gesendete Absturzberichte lassen sich dir nicht zuordnen und verfallen bei Sentry nach höchstens 90 Tagen.</li>
+</ul>
+<p>Du kannst dich auch an die oben genannte Adresse wenden: Wir löschen oder exportieren deine Daten innerhalb von 30 Tagen.</p>
 <h2>Deine Rechte</h2>
 <p>Du kannst Auskunft über deine Daten verlangen sowie ihre Berichtigung, Löschung oder Herausgabe, und du kannst der Verarbeitung widersprechen. Du kannst dich bei einer Datenschutzaufsicht beschweren, in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB), in der EU bei der Aufsichtsbehörde deines Landes.</p>
 <h2>Änderungen</h2>
