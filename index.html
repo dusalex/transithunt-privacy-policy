@@ -12,7 +12,7 @@ h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.15rem;margin-top:2rem}nav{fo
 <nav><a href="de/" hreflang="de" lang="de">Deutsch</a></nav>
 <main>
 <h1>TransitHunt privacy policy</h1>
-<p>Version of 3 October 2026. This policy covers the TransitHunt app in its closed test phase (TestFlight and the Google Play internal test track).</p>
+<p>Version of 19 December 2026. This policy covers the TransitHunt app.</p>
 <h2>Who is responsible</h2>
 <p>CundA Development<br>
 Alexander Duschau-Wicke<br>
@@ -21,23 +21,31 @@ Email: <a href="mailto:cunda-development@pm.me">cunda-development@pm.me</a></p>
 <p>TransitHunt is a location game for two or more people in a city: Mr. X hides, the detectives try to catch him. To do that, the app processes your location during a game.</p>
 <h2>What data the app processes, and why</h2>
 <ul>
-<li><strong>Anonymous account.</strong> On first launch the app creates an anonymous account on our server: a random identifier. No name, email address, phone number or password. Purpose: to recognise your device in the game.</li>
+<li><strong>Anonymous account.</strong> When you first create or join a game, after your consent (see below), the app creates an anonymous account on our server: a random identifier. No name, email address, phone number or password. Purpose: to recognise your device in the game. When the app signs in, our server also stores the IP address and a technical label of the app's software (such as "Dart/3.14"); both are deleted with the account.</li>
 <li><strong>Display name.</strong> The name you enter when you join a game. The other players of that game see it.</li>
 <li><strong>Location during a game.</strong> While you are in a game, the app reads your device's location (GPS) and sends it to our server, also while the app is in the background or the screen is locked (Android then shows a notification, iOS the location indicator). The other players see positions according to the game rules, Mr. X's position for example only at reveals. Outside a game the app does not read your location, and your location is used for nothing but the game.</li>
-<li><strong>Game data.</strong> Game code, roles, start and end of the game, capture attempts with time and distance, connection status (whether you are online).</li>
+<li><strong>Game data.</strong> Game code, roles, start and end of the game, capture attempts with time and distance and the answers to them, connection status (when your device was last online).</li>
+<li><strong>Consent.</strong> Who agreed (you, or a parent or guardian), when, and to which version of the consent text. No birth date and no contact detail.</li>
 </ul>
 <h2>Where the data is stored, and for how long</h2>
-<p>Our server runs on Supabase in the data region Europe (Zurich, Switzerland). Positions are deleted automatically 30 days after they were recorded; a game with its players, display names, capture attempts and other game data 30 days after it ended. The anonymous account's random identifier is kept until you ask for its deletion.</p>
+<p>Our server runs on Supabase in the data region Europe (Zurich, Switzerland). Positions are deleted automatically 30 days after they were recorded; a game with its players, display names, capture attempts and other game data 30 days after it ended. An account that is older than 30 days and belongs to no game can be deleted automatically. When you delete your data in the app, everything the game stored about you is deleted at once (see below). Separately, Supabase logs requests and sign-ins with the IP address and the account's identifier and keeps these logs for the time its own policy sets; they are not deleted together with the account.</p>
+<h2>Consent and age</h2>
+<p>Before your first game the app asks whether you are 16 or older or younger, and then asks for your consent to the processing described here. If you are under 16, a parent or guardian has to give the consent on your phone. On a phone that has no account yet, the app sends nothing to our server or to Sentry before the consent and creates no account. You withdraw the consent by deleting your data in the app.</p>
 <h2>Crash reports</h2>
-<p>If the app crashes or hits an error, it sends a report to Sentry (Functional Software, Inc.) in the EU data region (Germany). Reported are crashes, errors, app hangs (iOS), "app not responding" (Android) and terminations of the app by iOS in the foreground (usually for lack of memory).</p>
+<p>Crash reports are optional and stay off until you turn them on. You can do so on the consent screen or later on the app's privacy page. If you turned them on and the app crashes or hits an error, it sends a report to Sentry (Functional Software, Inc.) in the EU data region (Germany). Reported are crashes, errors, app hangs (iOS), "app not responding" (Android) and terminations of the app by iOS in the foreground (usually for lack of memory).</p>
 <p>A report contains: technical details of the error (stack trace), device model, operating system and version, language, time zone, app version, the device's technical state (such as memory, battery level, granted permissions), a random identifier of the app installation and, on iOS, a hashed (pseudonymised) device identifier. It contains no position from the game and no game content; identifiers in error messages are shortened. Your IP address is not stored. On receipt, Sentry may derive an approximate location (country and city) from it. Reports are kept for at most 90 days.</p>
 <p>Purpose: to find and fix defects.</p>
 <h2>Map</h2>
 <p>Map images are loaded from OpenFreeMap (<a href="https://openfreemap.org">openfreemap.org</a>). Like any website, their servers receive your IP address and the requested map area.</p>
 <h2>App stores</h2>
 <p>Distribution through TestFlight (Apple) and Google Play is subject to their own privacy policies.</p>
-<h2>What the test phase does not offer yet</h2>
-<p>The app has no consent dialog yet, and no in-app deletion or export of your data. These come before the app is available beyond the closed test group. Until then, a message to the address above is enough: we delete or export your data (account, display names, positions, game data) within 30 days.</p>
+<h2>Your data in the app</h2>
+<p>The app's privacy page, reached from its start screen, links to this policy and offers two actions:</p>
+<ul>
+<li><strong>Export my data</strong> saves your data as a file through your phone's share menu: the account's identifier, your display names, your games with your role, your positions, your capture attempts and answers, and your consent records. It holds no other player's name or position.</li>
+<li><strong>Delete my data</strong> deletes your account and your data from our server at once, and clears what the app stored on the phone. This withdraws your consent. The games you played stay for the other players, without your name, positions or capture attempts; a game only records that entries were removed. If you are still in a game, the app asks you to leave it first. Crash reports already sent cannot be matched to you and expire at Sentry after at most 90 days.</li>
+</ul>
+<p>You can also write to the address above: we delete or export your data within 30 days.</p>
 <h2>Your rights</h2>
 <p>You can request access to your data, its correction, deletion or a copy, and you can object to its processing. You can complain to a data protection authority: in Switzerland the Federal Data Protection and Information Commissioner (FDPIC), in the EU the authority of your country.</p>
 <h2>Changes</h2>
